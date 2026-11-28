@@ -1,0 +1,224 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "generated": 1795849200000,
+  "url": "SAMPLE DATA - synthetic, generated for testing only",
+  "title": "USGS Magnitude 2.5+ Earthquakes, Past Day",
+  "status": 200,
+  "api": "1.14.1",
+  "count": 6
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.7,
+    "place": "8 km WSW of Ridgecrest, CA",
+    "time": 1795827600000,
+    "updated": 1795844400000,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci40000001",
+    "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci40000001.geojson",
+    "felt": 655,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 331,
+    "net": "ci",
+    "code": "40000001",
+    "ids": ",ci40000001,",
+    "sources": ",ci,",
+    "types": ",origin,phase-data,",
+    "nst": null,
+    "dmin": null,
+    "rms": 0.4,
+    "gap": null,
+    "magType": "mw",
+    "type": "earthquake",
+    "title": "M 4.7 - 8 km WSW of Ridgecrest, CA"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -117.77,
+     35.6,
+     7.4
+    ]
+   },
+   "id": "ci40000001"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 5.8,
+    "place": "Southern Sumatra, Indonesia",
+    "time": 1795831200000,
+    "updated": 1795833600000,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000synt02",
+    "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000synt02.geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": "green",
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 509,
+    "net": "us",
+    "code": "7000synt02",
+    "ids": ",us7000synt02,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": null,
+    "dmin": null,
+    "rms": 0.4,
+    "gap": null,
+    "magType": "mww",
+    "type": "earthquake",
+    "title": "M 5.8 - Southern Sumatra, Indonesia"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.9,
+     -4.5,
+     35.0
+    ]
+   },
+   "id": "us7000synt02"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 6.2,
+    "place": "near the coast of Central Chile",
+    "time": 1795833600000,
+    "updated": 1795836600000,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000synt03",
+    "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000synt03.geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": "yellow",
+    "status": "reviewed",
+    "tsunami": 1,
+    "sig": 594,
+    "net": "us",
+    "code": "7000synt03",
+    "ids": ",us7000synt03,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": null,
+    "dmin": null,
+    "rms": 0.4,
+    "gap": null,
+    "magType": "mww",
+    "type": "earthquake",
+    "title": "M 6.2 - near the coast of Central Chile"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.9,
+     -33.0,
+     25.0
+    ]
+   },
+   "id": "us7000synt03"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 3.1,
+    "place": "12 km S of Nikiski, Alaska",
+    "time": 1795843200000,
+    "updated": 1795843320000,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ak0000007",
+    "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ak0000007.geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "automatic",
+    "tsunami": 0,
+    "sig": 144,
+    "net": "ak",
+    "code": "0000007",
+    "ids": ",ak0000007,",
+    "sources": ",ak,",
+    "types": ",origin,phase-data,",
+    "nst": null,
+    "dmin": null,
+    "rms": 0.4,
+    "gap": null,
+    "magType": "ml",
+    "type": "earthquake",
+    "title": "M 3.1 - 12 km S of Nikiski, Alaska"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -151.3,
+     60.6,
+     58.0
+    ]
+   },
+   "id": "ak0000007"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 5.5,
+    "place": "Tonga",
+    "time": 1795843800000,
+    "updated": 1795844100000,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000synt08",
+    "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000synt08.geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "automatic",
+    "tsunami": 0,
+    "sig": 466,
+    "net": "us",
+    "code": "7000synt08",
+    "ids": ",us7000synt08,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": null,
+    "dmin": null,
+    "rms": 0.4,
+    "gap": null,
+    "magType": "mww",
+    "type": "earthquake",
+    "title": "M 5.5 - Tonga"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -175.0,
+     -21.0,
+     10.0
+    ]
+   },
+   "id": "us7000synt08"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 3.0,
+    "place": "bad record",
+    "time": 1795849200000,
+    "updated": 1795849200000
+   },
+   "geometry": null,
+   "id": "bad0001"
+  }
+ ]
+}

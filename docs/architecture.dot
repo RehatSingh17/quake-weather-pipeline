@@ -1,0 +1,16 @@
+digraph ARCH {
+rankdir=LR; graph [fontname="Helvetica", pad=0.3, nodesep=0.4, ranksep=0.7, label="Pipeline architecture (Databricks medallion)", labelloc=t, fontsize=18];
+node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=11, margin="0.15,0.1"]; edge [color="#555555"];
+usgs [label="USGS Earthquake\nGeoJSON API", fillcolor="#d9e2f3"]; om [label="Open-Meteo\nForecast API", fillcolor="#d9e2f3"];
+subgraph cluster_db { label="Databricks workspace  (scheduled Job: hourly)"; style=dashed; fontname="Helvetica";
+ ing [label="01 ingest_to_landing\nretries + backoff", fillcolor="#fff2cc"];
+ land [label="Landing zone\nUC Volume (raw JSON)", shape=folder, fillcolor="#f2f2f2"];
+ br [label="02 BRONZE\nDelta: raw JSON +\nlineage columns", fillcolor="#f4b183"];
+ si [label="03 SILVER\nparsed, validated,\nMERGE dedup on event_id", fillcolor="#d0d0d0"];
+ go [label="04 GOLD\nstar schema\n(fact + 5 dims)", fillcolor="#ffd966"];
+ dq [label="05 Quality checks\nfail job on error", fillcolor="#e2f0d9"];
+ rej [label="silver_rejected\n(quarantine)", fillcolor="#f8cbad"];
+ ing -> land -> br -> si -> go -> dq; si -> rej [style=dashed]; }
+dash [label="AI/BI Dashboard\n(SQL datasets)", fillcolor="#c5e0b3"];
+usgs -> ing; om -> ing; go -> dash;
+}

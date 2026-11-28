@@ -1,0 +1,35 @@
+{
+ "event_id": "nc70000004",
+ "fetched_at": "2026-11-28T06:00:05Z",
+ "request": {
+  "latitude": 38.82,
+  "longitude": -122.8
+ },
+ "response": {
+  "latitude": 38.82,
+  "longitude": -122.8,
+  "generationtime_ms": 0.06,
+  "utc_offset_seconds": 0,
+  "timezone": "UTC",
+  "timezone_abbreviation": "UTC",
+  "elevation": 790.0,
+  "current_units": {
+   "time": "iso8601",
+   "interval": "seconds",
+   "temperature_2m": "\u00b0C",
+   "relative_humidity_2m": "%",
+   "precipitation": "mm",
+   "wind_speed_10m": "km/h",
+   "weather_code": "wmo code"
+  },
+  "current": {
+   "time": "2026-11-28T06:00",
+   "interval": 900,
+   "temperature_2m": 7.1,
+   "relative_humidity_2m": 92,
+   "precipitation": 0.2,
+   "wind_speed_10m": 4.3,
+   "weather_code": 61
+  }
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "event_id": "ak0000007",
+ "fetched_at": "2026-11-28T07:00:05Z",
+ "request": {
+  "latitude": 60.6,
+  "longitude": -151.3
+ },
+ "response": {
+  "latitude": 60.6,
+  "longitude": -151.3,
+  "generationtime_ms": 0.06,
+  "utc_offset_seconds": 0,
+  "timezone": "UTC",
+  "timezone_abbreviation": "UTC",
+  "elevation": 25.0,
+  "current_units": {
+   "time": "iso8601",
+   "interval": "seconds",
+   "temperature_2m": "\u00b0C",
+   "relative_humidity_2m": "%",
+   "precipitation": "mm",
+   "wind_speed_10m": "km/h",
+   "weather_code": "wmo code"
+  },
+  "current": {
+   "time": "2026-11-28T07:00",
+   "interval": 900,
+   "temperature_2m": -6.2,
+   "relative_humidity_2m": 85,
+   "precipitation": 0.0,
+   "wind_speed_10m": 7.2,
+   "weather_code": 73
+  }
+ }
+}
