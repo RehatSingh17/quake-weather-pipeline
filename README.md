@@ -2,7 +2,7 @@
 
 End-to-end data platform: **USGS earthquakes -> Open-Meteo weather at each epicentre -> Databricks medallion (Bronze / Silver / Gold) -> star schema -> dashboard**, automated with a scheduled Databricks Job.
 
-Author: _<your name>_ | Platform: Databricks Free Edition | Demo video: _<link>_
+Author: _Rehat Singh_ | Platform: Databricks Free Edition | 
 
 ![architecture](docs/architecture.png)
 
